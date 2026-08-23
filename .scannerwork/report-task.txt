@@ -1,0 +1,6 @@
+projectKey=sistema-pagos-proveedores-master
+serverUrl=http://localhost:9000
+serverVersion=26.7.0.124771
+dashboardUrl=http://localhost:9000/dashboard?id=sistema-pagos-proveedores-master
+ceTaskId=2a3385ab-7f1c-49ad-ab74-fc737cc8b913
+ceTaskUrl=http://localhost:9000/api/ce/task?id=2a3385ab-7f1c-49ad-ab74-fc737cc8b913
